@@ -1,0 +1,6 @@
+source,source_session_id,session_date,started_at,duration_min,focus,rpe,notes,exercise,set_index,reps,load_kg,rir,is_assisted,assistance_kg,set_notes
+csv,block1-upper-01,2026-05-10,2026-05-10T06:00:00,70,upper,7.5,"Bench + pull",bench press,1,5,80,2,false,,
+csv,block1-upper-01,2026-05-10,2026-05-10T06:00:00,70,upper,7.5,"Bench + pull",bench press,2,5,82.5,2,false,,
+csv,block1-upper-01,2026-05-10,2026-05-10T06:00:00,70,upper,7.5,"Bench + pull",pull-up,1,8,0,2,false,,
+csv,block1-lower-01,2026-05-08,2026-05-08T06:05:00,75,lower,8.0,"Lower body emphasis",squat,1,5,100,2,false,,
+csv,block1-lower-01,2026-05-08,2026-05-08T06:05:00,75,lower,8.0,"Lower body emphasis",hip thrust,1,8,110,2,false,,

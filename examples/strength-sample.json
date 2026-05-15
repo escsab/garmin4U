@@ -1,0 +1,17 @@
+[
+  {
+    "source": "json",
+    "source_session_id": "json-upper-2026-05-10",
+    "session_date": "2026-05-10",
+    "duration_min": 68,
+    "focus": "upper",
+    "rpe": 7.2,
+    "notes": "Upper body maintenance",
+    "sets": [
+      { "exercise": "bench press", "set_index": 1, "reps": 5, "load_kg": 77.5, "rir": 2 },
+      { "exercise": "pull-up", "set_index": 1, "reps": 8, "load_kg": 0, "rir": 2 },
+      { "exercise": "dips", "set_index": 1, "reps": 10, "load_kg": 12, "rir": 2 },
+      { "exercise": "biceps curl", "set_index": 1, "reps": 12, "load_kg": 14, "rir": 2 }
+    ]
+  }
+]
